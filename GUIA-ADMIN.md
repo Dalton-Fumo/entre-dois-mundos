@@ -7,7 +7,7 @@ Não é preciso saber programar.
 
 ## 1. Entrar no painel
 
-1. Abre: **`https://entre-dois-mundos.netlify.app/admin/`**
+1. Abre: **`https://uma-voz-entre-dois-mundos.com/admin/`**
 2. Clica **Sign in with GitHub**
 3. Autoriza (só na primeira vez)
 
