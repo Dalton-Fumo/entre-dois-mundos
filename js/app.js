@@ -138,6 +138,14 @@
       el.setAttribute("placeholder", t(el.getAttribute("data-i18n-placeholder")));
     });
 
+    var heroLogo = $("#heroLogo");
+    if (heroLogo) {
+      var logoSrc = heroLogo.getAttribute("data-src-" + lang);
+      if (logoSrc && heroLogo.getAttribute("src") !== logoSrc) heroLogo.setAttribute("src", logoSrc);
+      var logoAlt = heroLogo.getAttribute("data-alt-" + lang);
+      if (logoAlt) heroLogo.setAttribute("alt", logoAlt);
+    }
+
     refreshFileLabels();
   }
 

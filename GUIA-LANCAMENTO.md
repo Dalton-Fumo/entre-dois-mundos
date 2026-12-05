@@ -130,7 +130,7 @@ Se o teu repositório tiver outro nome, altera aqui (no GitHub, lápis → edita
 
 ### 4.4 Entrar
 
-1. Abre `https://entre-dois-mundos.netlify.app/admin/`
+1. Abre `https://uma-voz-entre-dois-mundos.com/admin/`
 2. **Sign in with GitHub** → **Authorize**
 3. Já está: podes criar e editar artigos.
 
